@@ -1,0 +1,6 @@
+train: ./images
+val: ./images
+test: ./images
+
+nc: 2
+names: ['weed', 'weed_cluster']
